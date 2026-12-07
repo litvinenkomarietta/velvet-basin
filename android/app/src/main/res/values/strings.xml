@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Velvet Basin</string>
+
+    <string name="app_title">VELVET BASIN</string>
+    <string name="loader_subtitle">RELAY THE COLOURS</string>
+    <string name="loading">LOADING</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="settings">SETTINGS</string>
+    <string name="drop">DROP</string>
+    <string name="resume">RESUME</string>
+    <string name="next">NEXT</string>
+    <string name="skip">SKIP</string>
+    <string name="cancel">CANCEL</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+    <string name="reset_confirm">RESET</string>
+
+    <string name="tagline">CATCH, HAND OFF, DELIVER</string>
+    <string name="menu_hint">ONE THUMB. THREE TIERS.</string>
+    <string name="first_relay">FIRST RELAY AWAITS</string>
+
+    <string name="stat_best_stage">BEST STAGE</string>
+    <string name="stat_best_chain">BEST CHAIN</string>
+    <string name="stat_delivered">DELIVERED</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_stage">STAGE</string>
+
+    <string name="chain_value">x%1$d</string>
+    <string name="stage_label">STAGE %1$d</string>
+    <string name="chain_label">CHAIN x%1$d</string>
+    <string name="rail_hint">DRAG TO MOVE · SWIPE UP TO RELAY</string>
+    <string name="rail_hint_held">SWIPE UP TO RELAY NOW</string>
+    <string name="rail_hint_swap">HOLD TO SWAP THE COLOUR</string>
+
+    <string name="relay_paused">RELAY PAUSED</string>
+    <string name="relay_broken">RELAY BROKEN</string>
+    <string name="wrong_colour">WRONG COLOUR DELIVERED</string>
+    <string name="basin_filled">BASIN FILLED</string>
+    <string name="stage_clear">STAGE CLEAR</string>
+    <string name="new_best_stage">NEW BEST STAGE</string>
+    <string name="no_orbs">NO ORBS REACHED THE BASIN</string>
+    <string name="result_context">STAGE %1$d · %2$d ORBS DELIVERED</string>
+    <string name="pause_context">STAGE %1$d · CHAIN x%2$d</string>
+
+    <string name="setting_preview_speed">PREVIEW SPEED</string>
+    <string name="setting_preview_speed_hint">HOW FAST ORBS FALL AND HOW MANY ARE PREVIEWED</string>
+    <string name="setting_thumb_side">THUMB SIDE</string>
+    <string name="setting_thumb_side_hint">WHICH EDGE HOLDS THE RAIL AND THE DROP BUTTON</string>
+    <string name="setting_relay_assist">RELAY ASSIST</string>
+    <string name="setting_relay_assist_hint">SHOWS THE PREDICTED LANDING COLUMN WHILE AN ORB FALLS</string>
+    <string name="speed_slow">SLOW</string>
+    <string name="speed_normal">NORMAL</string>
+    <string name="speed_swift">SWIFT</string>
+    <string name="side_left">LEFT</string>
+    <string name="side_right">RIGHT</string>
+    <string name="reset_body">THIS CLEARS BEST STAGE, DELIVERED ORBS AND TUTORIAL PROGRESS</string>
+
+    <string name="tutorial_step_1_title">DRAG TO MOVE</string>
+    <string name="tutorial_step_1_gesture">Slide your thumb across the rail below the cabinet</string>
+    <string name="tutorial_step_1_result">THE CARRIAGE FOLLOWS YOUR THUMB ALONG ITS TRACK</string>
+    <string name="tutorial_step_2_title">CATCH THE ORB</string>
+    <string name="tutorial_step_2_gesture">Park the carriage under the falling orb before it lands</string>
+    <string name="tutorial_step_2_result">A CAUGHT ORB SETTLES INTO THE CUP AND WAITS</string>
+    <string name="tutorial_step_3_title">SWIPE UP TO RELAY</string>
+    <string name="tutorial_step_3_gesture">Flick upward on the rail while the cup holds an orb</string>
+    <string name="tutorial_step_3_result">THE ORB IS HANDED DOWN TO THE NEXT TIER</string>
+    <string name="tutorial_step_4_title">MATCH THE SEQUENCE</string>
+    <string name="tutorial_step_4_gesture">Relay the orb whose colour the strip asks for</string>
+    <string name="tutorial_step_4_result">A MATCHING DELIVERY FILLS ONE DOT OF THE SEQUENCE</string>
+    <string name="tutorial_progress">STEP %1$d OF 4</string>
+
+    <string name="cd_pause">Pause the relay</string>
+    <string name="cd_home">Return to the menu</string>
+    <string name="cd_orb_violet">Violet orb</string>
+    <string name="cd_orb_amber">Amber orb</string>
+    <string name="cd_orb_mint">Mint orb</string>
+    <string name="cd_carriage">Catch carriage</string>
+    <string name="cd_basin">Delivery basin</string>
+    <string name="state_integrity">Relay integrity %1$d of %2$d</string>
+    <string name="state_selected">%1$s selected</string>
+    <string name="state_assist_on">Relay assist on</string>
+    <string name="state_assist_off">Relay assist off</string>
+    <string name="state_sequence">%1$d of %2$d colours delivered</string>
+</resources>
